@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Smiling green slime">
+  <path d="M32 5C17 5 9 17 8 32C7.500 39 2 43 2 50C2 57 8 60 14 58C18 56.700 20 59 24 60C29 61.300 31 58 35 58C39 58 41 61 46 60C50 59.200 52 57.500 55 57.500C60 57.500 62 54 62 50C62 43 56.500 39 56 32C55 17 47 5 32 5Z" fill="#32cd32" stroke="#14761a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M16 23C18 16 22 12.500 27 11" fill="none" stroke="#d6ffd0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="22" cy="31" r="7.500" fill="#fff"/>
+  <circle cx="42" cy="31" r="7.500" fill="#fff"/>
+  <circle cx="23" cy="32" r="5" fill="#222"/>
+  <circle cx="41" cy="32" r="5" fill="#222"/>
+  <circle cx="24.700" cy="30" r="1.800" fill="#fff"/>
+  <circle cx="42.700" cy="30" r="1.800" fill="#fff"/>
+  <ellipse cx="14.500" cy="42" rx="4.500" ry="3" fill="#ff69b4"/>
+  <ellipse cx="49.500" cy="42" rx="4.500" ry="3" fill="#ff69b4"/>
+  <path d="M24 42Q32 45 40 42Q39 52 32 52Q25 52 24 42Z" fill="#7a1048" stroke="#222" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M27.500 49Q32 45.500 36.500 49Q34.500 51.300 32 51.300Q29.500 51.300 27.500 49Z" fill="#ff69b4"/>
+</svg>

@@ -9,12 +9,14 @@ This website showcases popular slime products available for kids in 2026. It inc
 ## Files
 
 - `index.html`: The main HTML structure with updated product listings
-- `style.css`: CSS styles with added animations and image styling
-- `script.js`: JavaScript for interactive elements
+- `css/style.css`: CSS styles with added animations and image styling
+- `scripts/script.js`: JavaScript for interactive elements
+- `favicon.svg`: Smiling green slime browser tab icon
+- `sitemap.xml`: Page list to submit to Google Search Console
 
 ## Features
 
-- Product grid with placeholder images
+- Slime photos and product grid
 - Wiggle animation on product hover
 - Click effects for extra fun
 - Responsive design
@@ -25,14 +27,14 @@ Simply open `index.html` in any web browser or run a local server (e.g., `python
 
 ## Customization
 
-- Replace placeholder images with real slime photos
-- Update product details or add more items
-- Modify animations in `style.css`
+- Update slime photos in the `images` folder
+- Update product details or add more items (change prices in both the product card and the `application/ld+json` block in `index.html`)
+- Modify animations in `css/style.css`
 - Add your daughter's name in the about section
 
 ## Troubleshooting
 
-- If images don't load, check internet connection (using online placeholders)
+- If images don't load, check the image paths in `index.html`
 - For best viewing, use a modern web browser
 - Animations require CSS support
 

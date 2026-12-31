@@ -24,7 +24,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Alert on contact click
     const contactSection = document.getElementById('contact');
-    contactSection.addEventListener('click', function () {
+    contactSection.addEventListener('click', function (event) {
+        if (event.target.closest('a')) return;
         alert('Thanks for your interest in Time4Slime! We\'ll get back to you soon!');
     });
 });
