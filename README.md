@@ -16,7 +16,7 @@ This website showcases popular slime products available for kids in 2026. It inc
 
 ## Features
 
-- Slime photos and product grid
+- Slime pictures and product grid
 - Wiggle animation on product hover
 - Click effects for extra fun
 - Responsive design
@@ -27,8 +27,8 @@ Simply open `index.html` in any web browser or run a local server (e.g., `python
 
 ## Customization
 
-- Update slime photos in the `images` folder
-- Update product details or add more items (change prices in both the product card and the `application/ld+json` block in `index.html`)
+- Replace illustrative product pictures with slime photos in the `images` folder and update their image paths and captions in `index.html`
+- Update product details or add more items (change each size's price in both the product card and the `application/ld+json` block in `index.html`)
 - Modify animations in `css/style.css`
 - Add your daughter's name in the about section
 

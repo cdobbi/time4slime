@@ -173,6 +173,16 @@ img {
     margin: 0 auto;
 }
 
+.product figure {
+    margin: 0;
+}
+
+.product figcaption {
+    color: #555;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}
+
 #contact a {
     color: #4a0072;
 }
