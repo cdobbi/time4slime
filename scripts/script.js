@@ -16,16 +16,9 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', function () {
         const header = document.querySelector('header');
         if (window.scrollY > 50) {
-            header.style.backgroundColor = '#ff1493'; // Deep pink
+            header.style.backgroundColor = '#c71585'; // Darker pink
         } else {
-            header.style.backgroundColor = '#ff69b4'; // Hot pink
+            header.style.backgroundColor = '#d81b7f'; // Deep pink
         }
-    });
-
-    // Alert on contact click
-    const contactSection = document.getElementById('contact');
-    contactSection.addEventListener('click', function (event) {
-        if (event.target.closest('a')) return;
-        alert('Thanks for your interest in Time4Slime! We\'ll get back to you soon!');
     });
 });

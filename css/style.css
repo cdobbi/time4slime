@@ -8,8 +8,8 @@ body {
 }
 
 header {
-    background-color: #ff69b4;
-    /* Hot pink */
+    background-color: #d81b7f;
+    /* Deep pink */
     color: white;
     text-align: center;
     padding: 2rem 0;
@@ -26,8 +26,8 @@ header p {
 }
 
 nav {
-    background-color: #32cd32;
-    /* Lime green */
+    background-color: #1f8420;
+    /* Deep lime green */
     padding: 1rem 0;
 }
 
@@ -93,7 +93,7 @@ section {
 }
 
 .product h3 {
-    color: #ff69b4;
+    color: #d81b7f;
     margin-top: 0;
 }
 
@@ -123,12 +123,9 @@ section {
 
 footer {
     background-color: #ff69b4;
-    color: white;
+    color: #333;
     text-align: center;
     padding: 0.4rem 0;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
 }
 
 footer p {
@@ -185,4 +182,31 @@ img {
 
 #contact a {
     color: #4a0072;
+}
+
+.order-link {
+    display: inline-block;
+    padding: 0.2rem 0.9rem;
+    border-radius: 999px;
+    background-color: #d81b7f;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.order-link:hover,
+.order-link:focus-visible {
+    background-color: #a3125f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product {
+        transition: none;
+        transform: none !important;
+    }
+
+    .product:hover {
+        animation: none;
+    }
 }
