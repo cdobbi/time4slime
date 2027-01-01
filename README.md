@@ -13,6 +13,7 @@ This website showcases popular slime products available for kids in 2026. It inc
 - `scripts/script.js`: JavaScript for interactive elements
 - `favicon.svg`: Smiling green slime browser tab icon
 - `sitemap.xml`: Page list to submit to Google Search Console
+- `CNAME`: Connects GitHub Pages to time4slime.fun
 
 ## Features
 
