@@ -174,13 +174,19 @@ img {
     margin: 0;
 }
 
-.product figcaption {
-    color: #555;
-    font-size: 0.75rem;
-    margin-top: 0.25rem;
+.more-photos {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
 }
 
-#contact a {
+.more-photos img {
+    margin: 0;
+}
+
+#contact a,
+footer a {
     color: #4a0072;
 }
 

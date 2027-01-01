@@ -29,10 +29,11 @@ Simply open `index.html` in any web browser or run a local server (e.g., `python
 
 ## Customization
 
-- Replace illustrative product pictures with slime photos in the `images` folder and update their image paths and captions in `index.html`
+- Replace illustrative product pictures with slime photos in the `images` folder and update their image paths in `index.html`
 - Update product details or add more items (change each size's price in both the product card and the `application/ld+json` block in `index.html`)
 - Update payment methods and shipping time in the "How to order" text in `index.html`
 - Modify animations in `css/style.css`
+- After changing `css/style.css` or `scripts/script.js`, raise its `?v=` number in `index.html` so phones load the new version
 - Add your daughter's name in the about section
 
 ## Troubleshooting
